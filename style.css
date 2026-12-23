@@ -1,0 +1,435 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #2f3133;
+  background: #ffffff;
+}
+
+.part1 {
+  border-bottom: 1px solid #e6e9ec;
+}
+
+.part2 {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.part3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.part4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #46a874;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.part4 img {
+  width: 36px;
+  height: 36px;
+}
+
+.part5 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.part6 {
+  color: #7b8085;
+  font-size: 15px;
+}
+
+.part7 {
+  color: #46a874;
+  background: #ffffff;
+  border: 1px solid #dfe5e9;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+.part8 {
+  border-bottom: 1px solid #e6e9ec;
+}
+
+.part9 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.part10 {
+  color: #7b8085;
+  font-size: 14px;
+  padding: 16px 0;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+
+.part10:hover,
+.part11 {
+  color: #46a874;
+  border-bottom: 3px solid #46a874;
+}
+
+.part12 {
+  padding-top: 50px;
+}
+
+.part13 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.part14 {
+  width: 48%;
+  padding-bottom: 50px;
+}
+
+.part14 h1 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  margin-bottom: 24px;
+}
+
+.part14 p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #3c4043;
+  margin-bottom: 18px;
+}
+
+.part15 {
+  width: 52%;
+  text-align: right;
+}
+
+.part15 img {
+  max-width: 100%;
+  display: block;
+}
+
+.part16 {
+  background: #f7f8fc;
+  padding: 60px 0;
+}
+
+.part17 {
+  display: flex;
+  gap: 24px;
+}
+
+.part18 {
+  width: 50%;
+  border-radius: 18px;
+  padding: 40px 30px 30px;
+  text-align: center;
+}
+
+.part19 {
+  background: #ffe8dc;
+}
+
+.part20 {
+  background: #dff3ea;
+}
+
+.part18 h3 {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.part18 img {
+  max-width: 280px;
+  width: 100%;
+}
+
+.part21 {
+  background: #f7f8fc;
+  padding-bottom: 60px;
+}
+
+.part22 {
+  background: #fff3cc;
+  border-radius: 18px;
+  padding: 40px 30px 30px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.part22 h3 {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 30px;
+}
+
+.part23 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.part24 {
+  width: 30%;
+}
+
+.part24 img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.part25 {
+  width: 32%;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.part25 h4 {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.part26 {
+  border: 1px solid #e6e9ec;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.part26 label {
+  display: block;
+  font-size: 11px;
+  color: #7b8085;
+  margin-bottom: 4px;
+}
+
+.part26 input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #2f3133;
+}
+
+.part27 {
+  width: 100%;
+  background: #46a874;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.part28 {
+  width: 100%;
+  background: #ffffff;
+  color: #46a874;
+  border: 1px solid #dfe5e9;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.part29 {
+  background: #eaeaff;
+}
+
+.part30 {
+  background: #ffe8dc;
+}
+
+.part31 {
+  background: #dff3ea;
+  border-radius: 18px;
+  padding: 40px 40px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 24px;
+}
+
+.part32 {
+  width: 52%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.part32 h3 {
+  font-size: 20px;
+  line-height: 1.4;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.part32 img {
+  max-width: 240px;
+  width: 100%;
+  display: block;
+}
+
+.part33 {
+  width: 48%;
+  text-align: right;
+}
+.part33 img {
+  max-width: 100%;
+  display: block;
+  margin-left: auto;
+}
+
+.part34 {
+  background: #fff3cc;
+}
+
+.part35 {
+  background: #eaeaff;
+  padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.part35 img {
+  max-width: 190px;
+  width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.part36 {
+  background: #dff3ea;
+  padding: 50px 0;
+}
+
+.part37 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.part38 h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #2f3133;
+  margin-bottom: 16px;
+}
+
+.part38 p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #5c6368;
+}
+
+.part39 {
+  width: 140px;
+  height: 140px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 120px;
+}
+
+.part39 img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.part40 {
+  background: #ffffff;
+  padding: 50px 0 30px;
+}
+
+.part41 {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e6e9ec;
+}
+
+.part42 {
+  width: 32%;
+}
+
+.part42 p {
+  font-size: 14px;
+  color: #3c4043;
+  margin-top: 12px;
+}
+
+.part42 .part7 {
+  margin-top: 18px;
+}
+
+.part43 {
+  width: 22%;
+}
+
+.part43 p {
+  font-size: 14px;
+  color: #3c4043;
+  line-height: 1.4;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+.part43 p:hover {
+  color: #46a874;
+}
+.part44 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 24px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #7b8085;
+}
+
+.part45 {
+  width: 55%;
+}
+
+.part46 {
+  text-align: right;
+}
